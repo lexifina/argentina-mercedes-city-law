@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/mercedes/acts",
+ "path": "argentina/buenos-aires/mercedes/acts",
+ "acts": 196,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Mercedes (SIBOM)",
+ "name": "Mercedes",
+ "code": "AR-B-MERCEDES",
+ "language": "es",
+ "coverage": "196 acts, 196 dated versions from 2020-02-02 to 2026-10-24; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2020-02-02",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Mercedes (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
